@@ -12,6 +12,16 @@ The bugs/glitches it will fix are:
 * ***Explanation:*** Belly Drum specifically checks if the target has maximized Attack instead of checking if the Attack would be changed.
 * ***Status:*** `BUGFIX` adds checks which see if the Attack would be changed and then fails if it wouldn't change, accounting for Contrary as well.
 
+# Secret Power With Serene Grace Oversight
+* ***Description:*** The chance of Secret Power's secondary effects is not doubled by Serene Grace.
+* ***Explanation:*** They forgot to use the correct random function when creating the generation 5+ engine. It was fixed in generation 6.
+* ***Status:*** `BUGFIX` uses the correct function.
+
+# Power Trick And Form Changing Oversight
+* ***Description:*** The Power Trick status is not cleared from a Pokémon that changes form, even though it is cleared when a Pokémon transforms.
+* ***Explanation:*** They never stumbled upon this situation, since it's still not fixed in the newest games, which means they just didn't think about it.
+* ***Status:*** `BUGFIX` will clear the Power Trick status after form changing.
+
 # Called Move/Transform With Choice Item Glitch
 * ***Description:*** If a Pokémon is holding a Choice Item (Choice Band/Choice Scarf/Choice Specs) and then uses Metronome and calls a move it has in its moveset, the Pokémon will be locked into using that called move. Similarly, if the Pokémon uses Transform on a target that also has Transform, the Pokémon will be locked into using Transform after transforming.
 * ***Explanation:*** This happens because a Choice Item only locks moves that the user knows in order to prevent moves called from other moves being locked. Since this happens after a move is executed, it locks the called move or Transform because the Pokémon has the executed move in its moveset.
