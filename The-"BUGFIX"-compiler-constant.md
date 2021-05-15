@@ -17,10 +17,10 @@ The bugs/glitches it will fix are:
 * ***Explanation:*** They forgot to use the correct random function when creating the generation 5+ engine. It was fixed in generation 6.
 * ***Status:*** `BUGFIX` uses the correct function.
 
-# Power Trick And Form Changing Oversight
-* ***Description:*** The Power Trick status is not cleared from a Pokémon that changes form, even though it is cleared when a Pokémon transforms.
-* ***Explanation:*** They never stumbled upon this situation, since it's still not fixed in the newest games, which means they just didn't think about it.
-* ***Status:*** `BUGFIX` will clear the Power Trick status after form changing.
+# Power Trick And Form/Level Changing Oversight
+* ***Description:*** The Power Trick status is not cleared from a Pokémon that changes form or levels up, even though it is cleared when a Pokémon transforms.
+* ***Explanation:*** They probably never stumbled upon this situation until Aegislash came out.
+* ***Status:*** `BUGFIX` will clear the Power Trick status after form changing or leveling up.
 
 # Heal Bell Unaffected By Soundproof Oversight
 * ***Description:*** Heal Bell can affect targets with Soundproof.
